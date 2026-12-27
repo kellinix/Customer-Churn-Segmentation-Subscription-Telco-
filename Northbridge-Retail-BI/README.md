@@ -1,6 +1,6 @@
 # Northbridge Retail Intelligence
 
-A Power BI project analysing sales performance across 12 stores from January 2024 to December 2025.
+A Power BI project analysing sales performance across 12 stores from January 2024 to December 2025.\n\n[Download the Power BI project files](Northbridge-Retail-BI-Project.zip).
 
 ## Business question
 
