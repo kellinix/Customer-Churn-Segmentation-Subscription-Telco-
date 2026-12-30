@@ -79,12 +79,19 @@ Power BI Performance Analyzer was used after refreshing visuals on all five repo
 ## Screenshots
 
 ### Executive Overview
-![Executive Overview](screenshots/executive-overview.png)
+![Executive Overview](screenshots/executive-overview.webp)
 
 ### Store Detail
-![Store Detail](screenshots/store-detail.png)
+![Store Detail](screenshots/store-detail.webp)
 
-The screenshots currently included are the original overview and store detail captures. Refresh them after the final Store Detail KPI cards are populated, then add captures for Year-on-Year Analysis, Product Performance and Trend Analysis.
+### Year-on-Year Analysis
+![Year-on-Year Analysis](screenshots/year-on-year-analysis.webp)
+
+### Product Performance
+![Product Performance](screenshots/product-performance.webp)
+
+### Trend Analysis
+![Trend Analysis](screenshots/trend-analysis.webp)
 
 ## Data
 
