@@ -1,6 +1,8 @@
 # Northbridge Retail Intelligence
 
-A Power BI project analysing sales performance across 12 stores from January 2024 to December 2025.\n\n[Download the Power BI project files](Northbridge-Retail-BI-Project.zip).
+A Power BI project analysing sales performance across 12 stores from January 2024 to December 2025.
+
+[Download the Power BI project files](Northbridge-Retail-BI-Project.zip).
 
 ## Business question
 
@@ -60,8 +62,19 @@ Store 11 generated **£586,455.93** against a **£773,195** target (−24.2%) an
 
 ## Report pages
 
-- **Executive Overview**: overall performance and store variance
-- **Store Detail**: monthly performance, product category revenue and salesperson revenue
+- **Executive Overview**: business KPIs, monthly sales versus target, store variance, and store comparison by revenue and variance.
+- **Store Detail**: store selector, monthly sales versus target, revenue by salesperson, and revenue by product category.
+- **Year-on-Year Analysis**: monthly revenue changes versus the prior year, store-level comparisons, and heatmaps for selected underperforming months.
+- **Product Performance**: product units, average unit price, discount rate and revenue, with category and top-product comparisons.
+- **Trend Analysis**: monthly revenue alongside rolling three-month sales and target averages, with the rolling revenue gap available in the tooltip.
+
+## Row-level security
+
+The `StoreRegionAccess` role filters the `Stores` table by matching the signed-in user's email to a region in the disconnected `SecurityUsers` table. The Stores dimension then filters the related Sales and Targets tables. The role was checked in Power BI Desktop with **View as**. The sample email-to-region mappings are for training and should be replaced with the intended users before using the role in a real deployment.
+
+## Performance review
+
+Power BI Performance Analyzer was used after refreshing visuals on all five report pages. The slowest observed visual took about **295 ms** in Power BI Desktop. The product performance visuals were under **110 ms**, and the rolling trend chart took **70 ms**. These timings reflect this synthetic training model and local Desktop session.
 
 ## Screenshots
 
@@ -70,6 +83,8 @@ Store 11 generated **£586,455.93** against a **£773,195** target (−24.2%) an
 
 ### Store Detail
 ![Store Detail](screenshots/store-detail.png)
+
+The screenshots currently included are the original overview and store detail captures. Refresh them after the final Store Detail KPI cards are populated, then add captures for Year-on-Year Analysis, Product Performance and Trend Analysis.
 
 ## Data
 
